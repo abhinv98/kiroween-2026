@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+  Tokens in three layers.
+  1. Primitive: raw colours. Never used by components directly, and not
+     exposed as Tailwind utilities.
+  2. Semantic: what a colour means (shadcn/ui names).
+  3. Component: what one part of the page uses.
+  Components use only layers 2 and 3, through the utilities in @theme below.
+*/
+
+/* Remove Tailwind's default palette so only our tokens are available. */
+@theme {
+  --color-*: initial;
+}
+
+/* 1. Primitive */
+:root {
+  --ink-950: #0b0c11;
+  --ink-900: #12141b;
+  --ink-800: #1a1d27;
+  --ink-700: #262a37;
+  --ink-600: #3b4051;
+
+  --bone-50: #f2ebdb;
+  --bone-200: #d8cfb9;
+  --bone-400: #aaa18b;
+
+  --ash-400: #8d93a3;
+
+  --ecto-200: #c7fbe2;
+  --ecto-300: #8ff0c1;
+  --ecto-900: #143a2e;
+
+  --ember-300: #f6b48c;
+  --wisp-300: #c8b8ff;
+  --candle-300: #ffd479;
+
+  --radius-base: 0.25rem;
+}
+
+/* 2. Semantic */
+:root {
+  --radius: var(--radius-base);
+
+  --background: var(--ink-900);
+  --foreground: var(--bone-50);
+  --card: var(--ink-800);
+  --card-foreground: var(--bone-50);
+  --popover: var(--ink-800);
+  --popover-foreground: var(--bone-50);
+  --primary: var(--ecto-300);
+  --primary-foreground: var(--ink-950);
+  --secondary: var(--ink-700);
+  --secondary-foreground: var(--bone-50);
+  --muted: var(--ink-800);
+  --muted-foreground: var(--bone-400);
+  --accent: var(--ink-700);
+  --accent-foreground: var(--bone-50);
+  --destructive: var(--ember-300);
+  --border: var(--ink-600);
+  --input: var(--ink-600);
+  --ring: var(--candle-300);
+}
+
+/* 3. Component */
+:root {
+  --ghost-active: var(--ecto-300);
+  --ghost-active-glow: color-mix(in oklab, var(--ecto-300) 45%, transparent);
+  --ghost-resting: var(--ash-400);
+  --ghost-open: var(--ecto-200);
+
+  --line-number: var(--bone-400);
+  --line-highlight: var(--ecto-900);
+  --caption: var(--bone-200);
+
+  --panel: var(--ink-800);
+  --panel-border: var(--ink-600);
+
+  --kind-silent: var(--ecto-300);
+  --kind-conflict: var(--ember-300);
+  --kind-ambiguous: var(--wisp-300);
+
+  --board-cell: var(--ink-800);
+  --board-cell-alt: var(--ink-700);
+  --board-cell-foreground: var(--bone-50);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-ghost-active: var(--ghost-active);
+  --color-ghost-active-glow: var(--ghost-active-glow);
+  --color-ghost-resting: var(--ghost-resting);
+  --color-ghost-open: var(--ghost-open);
+  --color-line-number: var(--line-number);
+  --color-line-highlight: var(--line-highlight);
+  --color-caption: var(--caption);
+  --color-panel: var(--panel);
+  --color-panel-border: var(--panel-border);
+  --color-kind-silent: var(--kind-silent);
+  --color-kind-conflict: var(--kind-conflict);
+  --color-kind-ambiguous: var(--kind-ambiguous);
+  --color-board-cell: var(--board-cell);
+  --color-board-cell-alt: var(--board-cell-alt);
+  --color-board-cell-foreground: var(--board-cell-foreground);
+}
+
+@theme {
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, ui-serif, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --animate-ghost-float: ghost-float 3.6s ease-in-out infinite;
+  @keyframes ghost-float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-2px);
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+}
+
+/* Honour the operating system's reduced-motion setting everywhere. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

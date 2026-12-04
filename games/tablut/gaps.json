@@ -1,0 +1,297 @@
+[
+  {
+    "id": "G1",
+    "kind": "silent",
+    "lines": [
+      1,
+      3
+    ],
+    "question": "How big is the board? Line 1 says only \"a checkered board\", and line 3 says it has a central square.",
+    "readings": {
+      "a": "9 squares by 9.",
+      "b": "11 squares by 11."
+    }
+  },
+  {
+    "id": "G2",
+    "kind": "silent",
+    "lines": [
+      2,
+      6,
+      10,
+      12,
+      20
+    ],
+    "question": "Laws 3, 5 and 11 name squares a, A, b, e, f, g, i and m from the book's picture, which is not in the text (line 2 is only \"[Illustration]\"). Do these laws work anywhere the pieces stand the same way, or only on the exact squares in the picture?",
+    "readings": {
+      "a": "Anywhere. The letters only show an example, and each law works wherever the pieces stand in the same pattern.",
+      "b": "Only on the exact squares the picture marks, so the picture must be supplied before these laws can be used."
+    }
+  },
+  {
+    "id": "G3",
+    "kind": "silent",
+    "lines": [
+      3,
+      9,
+      14
+    ],
+    "question": "When the castle is empty, may other pieces pass over it on the way to another square?",
+    "readings": {
+      "a": "Yes. They may pass over it, but not stop on it.",
+      "b": "No. The empty castle blocks the way, like a piece."
+    }
+  },
+  {
+    "id": "G4",
+    "kind": "silent",
+    "lines": [
+      3,
+      17
+    ],
+    "question": "Once the king has left the castle, may he move back into it?",
+    "readings": {
+      "a": "Yes. The castle is his station, and he may stop on it again.",
+      "b": "No. Once he has left it, he may not stop on it again."
+    }
+  },
+  {
+    "id": "G5",
+    "kind": "conflict",
+    "lines": [
+      4,
+      17,
+      18,
+      20
+    ],
+    "question": "Where are the eight squares marked 2 and 3 that the Swedes start on? Line 4 says all eight adjoin the castle, but lines 18 and 20 put a 3 next to a 2, on the far side from the king.",
+    "readings": {
+      "a": "In a cross: the four squares marked 2 touch the sides of the castle, and each square marked 3 is the next square straight out from a 2.",
+      "b": "In a ring: all eight touch the castle; the four marked 2 touch its sides and the four marked 3 touch its corners."
+    }
+  },
+  {
+    "id": "G6",
+    "kind": "ambiguous",
+    "lines": [
+      3,
+      5
+    ],
+    "question": "Line 5 puts the Muscovites \"four together in the middle of each side\". How do the four stand?",
+    "readings": {
+      "a": "In a straight row of four along the edge, as near the middle of the side as the board allows.",
+      "b": "Three in a row along the edge, centred on the middle square of the side, with the fourth on the square just inside the middle one."
+    }
+  },
+  {
+    "id": "G7",
+    "kind": "silent",
+    "lines": [
+      5,
+      6
+    ],
+    "question": "Line 6 only says the lettered squares are open to any piece. Once one of the embroidered squares that the Muscovites occupy is empty, may a Swede or the king stop on it?",
+    "readings": {
+      "a": "Yes. An empty embroidered square is open to any piece.",
+      "b": "No. Only Muscovites may stop on the embroidered squares."
+    }
+  },
+  {
+    "id": "G8",
+    "kind": "silent",
+    "lines": [
+      8,
+      15
+    ],
+    "question": "What happens when the side whose turn it is has no piece that can move?",
+    "readings": {
+      "a": "That side loses.",
+      "b": "That side misses its turn, and the other side moves again."
+    }
+  },
+  {
+    "id": "G9",
+    "kind": "silent",
+    "lines": [
+      10,
+      11,
+      12
+    ],
+    "question": "What exactly counts as the king escaping? The laws speak of a free road and an exit, but never say where the road ends.",
+    "readings": {
+      "a": "He reaches any square on the edge of the board.",
+      "b": "He moves off the board: he travels along a clear straight line and leaves past the edge, so standing on an edge square is not yet an escape."
+    }
+  },
+  {
+    "id": "G10",
+    "kind": "ambiguous",
+    "lines": [
+      10,
+      12
+    ],
+    "question": "Law 5 says no piece may be \"either in f or g, i or m\". Must both ways be clear (f and g, and also i and m), or is one clear way enough?",
+    "readings": {
+      "a": "Both ways must be clear.",
+      "b": "One clear way is enough."
+    }
+  },
+  {
+    "id": "G11",
+    "kind": "silent",
+    "lines": [
+      11
+    ],
+    "question": "Who wins when the king escapes? Law 4 says only that \"the contest is at an end\".",
+    "readings": {
+      "a": "The king and the Swedes.",
+      "b": "Nobody. The game just ends, because the text names no winner."
+    }
+  },
+  {
+    "id": "G12",
+    "kind": "silent",
+    "lines": [
+      11,
+      15,
+      21
+    ],
+    "question": "Can a game end with no winner, for example when the same moves keep repeating?",
+    "readings": {
+      "a": "Yes. If the same position keeps coming back and neither side can get anywhere, the game ends with no winner.",
+      "b": "No. There is no draw; play goes on until the king escapes or is taken."
+    }
+  },
+  {
+    "id": "G13",
+    "kind": "ambiguous",
+    "lines": [
+      11,
+      12
+    ],
+    "question": "Law 5 says that when the king stands on e with the ways clear, \"his exit cannot be prevented\". Does the game end right there?",
+    "readings": {
+      "a": "Yes. The king counts as escaped at once.",
+      "b": "No. The Muscovites still take their turn, and the king must then move out by a way that is still clear."
+    }
+  },
+  {
+    "id": "G14",
+    "kind": "ambiguous",
+    "lines": [
+      13
+    ],
+    "question": "When two ways are open, does the player call out tuichu instead of raichi, or both?",
+    "readings": {
+      "a": "Instead: raichi for one free way, tuichu for two.",
+      "b": "Both: raichi, and then tuichu as well."
+    }
+  },
+  {
+    "id": "G15",
+    "kind": "silent",
+    "lines": [
+      10,
+      13
+    ],
+    "question": "What happens if the person who moves the king does not call out raichi (or tuichu) when a way is free?",
+    "readings": {
+      "a": "Nothing. The call is only a warning, and the king may still escape.",
+      "b": "The king may not escape by a way that was not called out."
+    }
+  },
+  {
+    "id": "G16",
+    "kind": "silent",
+    "lines": [
+      15
+    ],
+    "question": "Which side makes the first move? Law 8 says the two sides take turns, but not who starts.",
+    "readings": {
+      "a": "The Swedes.",
+      "b": "The Muscovites."
+    }
+  },
+  {
+    "id": "G17",
+    "kind": "ambiguous",
+    "lines": [
+      16,
+      18,
+      19,
+      20
+    ],
+    "question": "If a piece moves into a trap by itself, for example a man stepping into the gap between two enemies, is it taken?",
+    "readings": {
+      "a": "No. A piece is only taken when the other side's move closes the trap.",
+      "b": "Yes. A piece is taken whenever it stands trapped after any move, even its own."
+    }
+  },
+  {
+    "id": "G18",
+    "kind": "ambiguous",
+    "lines": [
+      16
+    ],
+    "question": "Law 9 kills a man who gets between two enemies. Must the two enemies stand on opposite sides of him along a row or column, or does a diagonal count too?",
+    "readings": {
+      "a": "Only along a row or column.",
+      "b": "Along a row, a column or a diagonal."
+    }
+  },
+  {
+    "id": "G19",
+    "kind": "silent",
+    "lines": [
+      16
+    ],
+    "question": "Can the king help kill a Muscovite, as one of the two pieces it is caught between?",
+    "readings": {
+      "a": "Yes. The king counts as an enemy of the Muscovites for this.",
+      "b": "No. Only two Swedes can kill a Muscovite."
+    }
+  },
+  {
+    "id": "G20",
+    "kind": "ambiguous",
+    "lines": [
+      16,
+      17,
+      18
+    ],
+    "question": "Line 18 says a Swede caught between his own king and a Muscovite is killed. Does that happen only in the castle case of law 10?",
+    "readings": {
+      "a": "Only then: the king is in the castle with enemies on three squares marked 2, the Swede is on the fourth square marked 2, and a Muscovite is on the 3 next to it.",
+      "b": "Anywhere: a Swede caught in a straight line between his own king and a Muscovite is killed."
+    }
+  },
+  {
+    "id": "G21",
+    "kind": "silent",
+    "lines": [
+      16,
+      19,
+      20
+    ],
+    "question": "Can the king be taken anywhere other than in the castle (law 10) or on a square marked 2 (law 11)?",
+    "readings": {
+      "a": "No. Anywhere else, the king cannot be taken.",
+      "b": "Yes. Anywhere else, he is taken when enemies stand on all four sides of him."
+    }
+  },
+  {
+    "id": "G22",
+    "kind": "silent",
+    "lines": [
+      4,
+      13,
+      15,
+      21
+    ],
+    "question": "On the Swedes' turn, may the king be moved instead of a Swede? Law 8 says only that the Swedes and the Muscovites take turns, and line 4 calls the Swedes the king's subjects, so the king is not named as one of them.",
+    "readings": {
+      "a": "Yes. The king moves on the Swedes' turn, as one of their pieces.",
+      "b": "No. The king has his own turn, separate from the Swedes' turn."
+    }
+  }
+]
